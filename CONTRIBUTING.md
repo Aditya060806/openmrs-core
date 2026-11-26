@@ -40,7 +40,7 @@ Regardless of whether you're reporting the bug to the OpenMRS core team or to a 
 
 1. After finding a JIRA issue for the "Ready for Work" bug or feature on which you'd like to work, claim the issue by clicking the "Claim Issue" button. This will assign the issue to you and change its status to "In Progress".
 
-2. [Fork the repo](http://help.github.com/fork-a-repo) on which you're working, clone your forked repo to your local computer, and set up the upstream remote:
+2. [Fork the repo](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo) on which you're working, clone your forked repo to your local computer, and set up the upstream remote:
 
         git clone git://github.com/YourGitHubUserName/openmrs-core.git
         git remote add upstream https://github.com/openmrs/openmrs-core.git
@@ -133,4 +133,4 @@ Regardless of whether you're reporting the bug to the OpenMRS core team or to a 
 
 * [Issue tracker (JIRA)](https://issues.openmrs.org)
 * [General GitHub documentation](http://help.github.com/)
-* [GitHub pull request documentation](http://help.github.com/send-pull-requests/)
+* [GitHub pull request documentation](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request)
